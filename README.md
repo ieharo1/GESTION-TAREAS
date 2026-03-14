@@ -1,41 +1,70 @@
-# 💻 Demo04 (C#)
+# Gestión de Tareas (Trello)
 
-Proyecto C# de demostración para prácticas de programación desarrollado por **Isaac Esteban Haro Torres**.
+Proyecto desarrollado por **Isaac Esteban Haro Torres**.
 
 ---
 
 ## 📝 Descripción
 
-Aplicación C# que muestra conceptos básicos de programación estructurada y manejo de datos.
+Sistema de gestión de tareas tipo Trello con tableros, listas y tarjetas.
+
+### ¿Qué hace este proyecto?
+
+- **Proyectos**: Crear y gestionar proyectos
+- **Tableros**: Organización visual
+- **Listas**: Columnas (To Do, In Progress, Done)
+- **Tareas**: Tarjetas con estados
+- **Dashboard**: Métricas de productividad
 
 ---
 
 ## ✨ Características
 
-- Ejemplos de estructuras de control
-- Manejo de variables y tipos de datos
-- Operaciones básicas de entrada/salida
+| Característica | Descripción |
+|----------------|-------------|
+| 📋 **Proyectos** | Gestión de proyectos |
+| 📊 **Tableros** | Tableros Kanban |
+| ✅ **Tareas** | Tareas con estados |
+| 🔄 **Drag & Drop** | Mover tareas |
+| 📊 **Dashboard** | Productividad |
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Stack
 
-- C# .NET Framework
-- Windows Forms
+- PHP 8.2, Laravel 11, Filament 3
+- MySQL/MariaDB
+- Docker, Docker Compose, Nginx
+
+---
+
+## 🚀 Instalación
+
+```bash
+composer install
+php artisan key:generate
+php artisan migrate
+php artisan db:seed
+
+# Docker
+docker compose up -d --build
+```
+
+### Credenciales
+
+| Email | Contraseña |
+|-------|------------|
+| admin@trello.com | password |
 
 ---
 
 ## 👨‍💻 Desarrollado por Isaac Esteban Haro Torres
 
-**Ingeniero en Sistemas · Full Stack · Automatización · Data**
-
-- 📧 Email: zackharo1@gmail.com
-- 📱 WhatsApp: 098805517
-- 💻 GitHub: https://github.com/ieharo1
-- 🌐 Portafolio: https://ieharo1.github.io/portafolio-isaac.haro/
+- 📧 zackharo1@gmail.com
+- 📱 098805517
+- 💻 https://github.com/ieharo1
+- 🌐 https://ieharo1.github.io/portafolio-isaac.haro/
 
 ---
 
-## 📄 Licencia
-
-© 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.
+© 2026 Isaac Esteban Haro Torres

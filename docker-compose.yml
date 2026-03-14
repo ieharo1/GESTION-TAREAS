@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/var/www/html
+    environment:
+      - APP_ENV=local
+      - DB_HOST=mysql
+      - DB_PORT=3306
+      - DB_DATABASE=trello_demo04
+      - DB_USERNAME=root
+      - DB_PASSWORD=root123
+    depends_on:
+      - mysql
+    networks:
+      - trello-network
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - .:/var/www/html
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - app
+    networks:
+      - trello-network
+
+  mysql:
+    image: mysql:8.0
+    ports:
+      - "3306:3306"
+    environment:
+      - MYSQL_ROOT_PASSWORD=root123
+      - MYSQL_DATABASE=trello_demo04
+    volumes:
+      - mysql-data:/var/lib/mysql
+    networks:
+      - trello-network
+
+volumes:
+  mysql-data:
+
+networks:
+  trello-network:
+    driver: bridge
